@@ -25,37 +25,33 @@ I enjoy building applications, exploring new technologies, and continuously impr
 ## 🛠️ Technologies & Tools
 
 ### 💻 Programming Languages
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,php,dart,cpp](https://skillicons.dev/icons?i=js,php,dart,cpp)" />
-\</p>
+- JavaScript
+- PHP
+- Dart
+- C++
 
 ### 🌐 Web Development
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,nodejs,express](https://skillicons.dev/icons?i=react,nodejs,express)" /> \</p>
+- React.js
+- Node.js
+- Express.js
 
 ### 📱 Mobile Development
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=flutter](https://skillicons.dev/icons?i=flutter)" /> \</p>
+- Flutter
 
 ### 🗄️ Databases
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres](https://skillicons.dev/icons?i=mongodb,mysql,postgres)" />
-\</p>
+- MongoDB
+- MySQL
+- PostgreSQL
+- SQL
 
 ### 📊 Data Analysis & Productivity
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=database&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=database\&logoColor=white)" />
-\</p>
+- Microsoft Excel
 
 ### 🔧 Tools
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,visualstudio](https://skillicons.dev/icons?i=git,github,vscode,visualstudio)" />
-\</p>
+- Git
+- GitHub
+- Visual Studio Code
+- Visual Studio
 
 ---
 
@@ -69,22 +65,10 @@ I enjoy building applications, exploring new technologies, and continuously impr
 
 ---
 
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
----
-
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: [My LinkedIn Profile https://www.linkedin.com/in/ismael-haider-4446a636a/]
-- 📧 Email: ismaelbanzer332211@gmail.com
+- 💼 https://www.linkedin.com/in/ismael-haider-4446a636a/
+- 📧 ismaelbanzer332211@gmail.com
 
 ---
 
